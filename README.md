@@ -1,5 +1,8 @@
-<div align="center">
-<img width="1200" height="475" alt="https://img.spiritual.agency/i/0tagQq81" />
+<div style="text-align: center;">
+  <img src="https://img.spiritual.agency/i/0tagQq81" 
+       width="1200" 
+       height="475" 
+       alt="The Spiritual Agency GitHub Banner" />
 </div>
 
 # Run and deploy FSV-Studio
