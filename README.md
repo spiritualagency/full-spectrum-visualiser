@@ -1,12 +1,10 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1200" height="475" alt="https://img.spiritual.agency/i/0tagQq81" />
 </div>
 
-# Run and deploy your AI Studio app
+# Run and deploy FSV-Studio
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/a469a0a8-40d0-4a69-b9ff-5dc597e27888
+This contains everything you need to run FSV-Studio locally.
 
 ## Run Locally
 
