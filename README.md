@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="https://img.spiritual.agency/i/0tagQq81"/>
+<img width="1200" height="475" alt="https://img.spiritual.agency/i/0tagQq81" />
 </div>
 
 # Run and deploy FSV-Studio
